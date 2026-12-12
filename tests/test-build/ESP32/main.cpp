@@ -6,8 +6,8 @@
 auto mhz19c_uart1 = MHZ19C_UART1();
 auto mhz19c_uart2 = MHZ19C_UART2();
 
-auto mhz19e_uart1 = MHZ19C_UART1();
-auto mhz19e_uart2 = MHZ19C_UART2();
+auto mhz19e_uart1 = MHZ19E_UART1();
+auto mhz19e_uart2 = MHZ19E_UART2();
 
 void setup()
 {
