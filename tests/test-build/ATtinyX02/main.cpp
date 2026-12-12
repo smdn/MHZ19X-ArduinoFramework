@@ -5,6 +5,7 @@
 
 auto mhz19c = MHZ19C<PIN_PA6, PIN_PA7>();
 auto mhz19e = MHZ19E<PIN_PA6, PIN_PA7>();
+auto mhz1911a = MHZ1911A<PIN_PA6, PIN_PA7>();
 
 void setup()
 {
@@ -13,10 +14,14 @@ void setup()
 
   mhz19e.begin();
 
+  mhz1911a.begin();
+
   // switchSelfCalibration()
   mhz19c.switchSelfCalibration(true);
 
   mhz19e.switchSelfCalibration(true);
+
+  mhz1911a.switchSelfCalibration(true);
 }
 
 void loop()
@@ -28,4 +33,6 @@ void loop()
   result = mhz19c.getCO2Concentration(co2ppm);
 
   result = mhz19e.getCO2Concentration(co2ppm);
+
+  result = mhz1911a.getCO2Concentration(co2ppm);
 }

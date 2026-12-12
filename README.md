@@ -82,6 +82,7 @@ void loop()
 ## Modules confirmed to work / 動作確認済みモジュール
 - MH-Z19C
 - MH-Z19E
+- MH-Z1911A
 
 > [!NOTE]
 > 他のセンサーモジュールでも動作する可能性はありますが、実機での動作は未検証です。
@@ -91,6 +92,7 @@ void loop()
 |-|-|-|
 |MH-Z19C|![MH-Z19C](./doc/modules/MH-Z19C.jpg)|[https://www.winsen-sensor.com/sensors/co2-sensor/mh-z19c.html](https://www.winsen-sensor.com/sensors/co2-sensor/mh-z19c.html)|
 |MH-Z19E|![MH-Z19E](./doc/modules/MH-Z19E.jpg)|[https://www.winsen-sensor.com/sensors/co2-sensor/mh-z19e.html](https://www.winsen-sensor.com/sensors/co2-sensor/mh-z19e.html)|
+|MH-Z1911A|![MH-Z1911A](./doc/modules/MH-Z1911A.jpg)|[https://www.winsen-sensor.com/product/mh-z1911a.html](https://www.winsen-sensor.com/product/mh-z1911a.html)|
 
 ## Boards and MCUs confirmed to work / 動作確認済みのボードとMCU
 - ESP32

@@ -38,6 +38,10 @@ using MHZ19C_UART2 = MHZ19XDriver<ESP32HardwareSerialStream<2, 16, 17>>;
 // alias for MHZ19E + UART1/2
 using MHZ19E_UART1 = MHZ19XDriver<ESP32HardwareSerialStream<1, 9, 10>>;
 using MHZ19E_UART2 = MHZ19XDriver<ESP32HardwareSerialStream<2, 16, 17>>;
+
+// alias for MHZ1911A + UART1/2
+using MHZ1911A_UART1 = MHZ19XDriver<ESP32HardwareSerialStream<1, 9, 10>>;
+using MHZ1911A_UART2 = MHZ19XDriver<ESP32HardwareSerialStream<2, 16, 17>>;
 #endif // ARDUINO_ARCH_ESP32
 
 //
@@ -51,6 +55,9 @@ using MHZ19C = MHZ19XDriver<DefaultSerialStream>;
 
 // alias for MHZ19E
 using MHZ19E = MHZ19XDriver<DefaultSerialStream>;
+
+// alias for MHZ1911A
+using MHZ1911A = MHZ19XDriver<DefaultSerialStream>;
 #endif
 
 //
@@ -73,6 +80,9 @@ using MHZ19C_Serial1 = MHZ19XDriver<Serial1Stream>;
 
 // alias for MHZ19E + Serial1
 using MHZ19E_Serial1 = MHZ19XDriver<Serial1Stream>;
+
+// alias for MHZ1911A + Serial1
+using MHZ1911A_Serial1 = MHZ19XDriver<Serial1Stream>;
 #endif
 
 #if defined(HAVE_HWSERIAL2)
@@ -89,6 +99,9 @@ using MHZ19C_Serial2 = MHZ19XDriver<Serial2Stream>;
 
 // alias for MHZ19E + Serial2
 using MHZ19E_Serial2 = MHZ19XDriver<Serial2Stream>;
+
+// alias for MHZ1911A + Serial2
+using MHZ1911A_Serial2 = MHZ19XDriver<Serial2Stream>;
 #endif
 
 #if defined(HAVE_HWSERIAL3)
@@ -105,6 +118,9 @@ using MHZ19C_Serial3 = MHZ19XDriver<Serial3Stream>;
 
 // alias for MHZ19E + Serial3
 using MHZ19E_Serial3 = MHZ19XDriver<Serial3Stream>;
+
+// alias for MHZ1911A + Serial3
+using MHZ1911A_Serial3 = MHZ19XDriver<Serial3Stream>;
 #endif
 
 #endif //__AVR_ATmega4809__
@@ -155,6 +171,12 @@ template <
   int8_t PIN_TX
 >
 using MHZ19E = MHZ19XDriver<TunedBaud9600SloppySoftwareSerialStream<PIN_RX, PIN_TX>>;
+
+template <
+  int8_t PIN_RX,
+  int8_t PIN_TX
+>
+using MHZ1911A = MHZ19XDriver<TunedBaud9600SloppySoftwareSerialStream<PIN_RX, PIN_TX>>;
 #endif // __AVR_ATtinyx02__
 
 #endif // MHZ19X_h
