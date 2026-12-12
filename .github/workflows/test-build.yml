@@ -13,6 +13,7 @@ on:
       - 'src/**/*.h'
       - 'src/**/*.hpp'
       - 'tests/test-build/**/*.cpp'
+      - '.github/workflows/test-build.yml'
 
   pull_request:
     branches: [ main ]
